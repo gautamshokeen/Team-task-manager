@@ -1,0 +1,134 @@
+.profile-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-primary), #8b5cf6);
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.profile-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.35rem;
+}
+
+.profile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.profile-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+}
+
+.profile-stat {
+  padding: 1.25rem;
+  border-radius: var(--border-radius);
+  display: grid;
+  gap: 0.4rem;
+}
+
+.profile-stat span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.profile-stat strong {
+  color: var(--text-primary);
+  font-size: 1.7rem;
+}
+
+.profile-tasks {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+}
+
+.profile-section-title {
+  margin-bottom: 1rem;
+}
+
+.profile-section-title h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-section-title p,
+.profile-empty {
+  color: var(--text-secondary);
+}
+
+.profile-task-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.profile-task {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.profile-task h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-task p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.profile-task-meta {
+  min-width: 170px;
+  display: grid;
+  gap: 0.25rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-align: right;
+  text-transform: capitalize;
+}
+
+@media (max-width: 720px) {
+  .profile-header,
+  .profile-task {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .profile-task-meta {
+    min-width: 0;
+    text-align: left;
+  }
+}
